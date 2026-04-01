@@ -1,0 +1,64 @@
+/*Vector:-
+-size & capacity
+-push_back and pop_back
+-emplace_back
+-at() or []
+-front & back
+-erase
+-insert:-v.insert(pos,value)
+-clear
+-empty
+Iterators:-
+-vec.begin()
+-vec.end()
+*/
+#include <iostream>
+#include <vector>
+
+using namespace std;
+int main(){
+
+    vector <int> v;
+    cout<<"size:"<<v.size()<<endl;
+    cout<<"capacity:"<<v.capacity()<<endl;
+
+    v.push_back(1);
+    cout<<"size:"<<v.size()<<endl;
+    cout<<"capacity:"<<v.capacity()<<endl;
+
+    v.push_back(2);
+    cout<<"size:"<<v.size()<<endl;
+    cout<<"capacity:"<<v.capacity()<<endl;
+
+    v.push_back(3);
+    cout<<"size:"<<v.size()<<endl;
+    cout<<"capacity:"<<v.capacity()<<endl;
+
+    v.push_back(4);
+    cout<<"size:"<<v.size()<<endl;
+    cout<<"capacity:"<<v.capacity()<<endl;
+
+    v.push_back(5);
+    cout<<"size:"<<v.size()<<endl;
+    cout<<"capacity:"<<v.capacity()<<endl; 
+
+    v.push_back(6);
+    cout<<"size:"<<v.size()<<endl;
+    cout<<"capacity:"<<v.capacity()<<endl;
+
+    v.pop_back();
+    cout<<"size:"<<v.size()<<endl;
+    cout<<"capacity:"<<v.capacity()<<endl; 
+    
+    v.pop_back();
+    cout<<"size:"<<v.size()<<endl;
+    cout<<"capacity:"<<v.capacity()<<endl;
+    
+    v.pop_back();
+    cout<<"size:"<<v.size()<<endl;
+    cout<<"capacity:"<<v.capacity()<<endl;
+
+    return 0;
+
+
+}

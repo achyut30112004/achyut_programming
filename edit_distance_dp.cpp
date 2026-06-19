@@ -1,5 +1,5 @@
-class Solution {
-public:
+#include<iostream>
+using namespace std;
 
     int minDistance(string word1, string word2) {
         int n=word1.length() ;
@@ -12,7 +12,6 @@ public:
         for(int j=1;j<m+1;j++){
             dp[0][j]=j;
         }
-
         for(int i=1;i<n+1;i++){
             for(int j=1;j<m+1;j++){
                 if(word1[i-1]==word2[j-1]){
@@ -24,5 +23,13 @@ public:
             }
         }
         return dp[n][m];
+        
     }
-};
+int main(){
+    string str1,str2;
+    cout<<"Enter string str1:";cin>>str1;
+    cout<<"Enter string str2:";cin>>str2;
+
+    cout<<"No. of operations required: "<<minDistance(str1,str2)<<"\n";
+    return 0;
+}

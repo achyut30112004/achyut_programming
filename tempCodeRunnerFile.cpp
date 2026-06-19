@@ -1,1 +1,1 @@
-How do you check if a string contains all unique characters?
+result.push_back(first_pos(0,5,nums.key));
